@@ -54,6 +54,7 @@ HR-Employee-Attrition-Analysis/
 ├── HR Employee Attrition Analysis.pbix
 └── README.md
 ```
+![HR Dashboard](HR_Dashboard.png)
 
 ## Objective
 To transform raw HR data into meaningful insights through data cleaning, analysis and interactive visualization.
